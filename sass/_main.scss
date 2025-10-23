@@ -1,0 +1,30 @@
+main {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+}
+
+.small-image {
+  padding: $space;
+  background-color: theme-color(bg-gray);
+  color: theme-color(text);
+  margin-top: 10px;
+}
+
+.large-image {
+  padding: $space-banner;
+  background-color: theme-color(bg-gray);
+  color: theme-color(text);
+}
+
+h2,
+p {
+  padding-top: $space-top;
+  padding-bottom: $space-top;
+}
+#left-side {
+  background-color: theme-color(bg-left-side);
+  padding: $space;
+}
+#right-side {
+  padding: $space;
+}

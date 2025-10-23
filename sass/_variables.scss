@@ -1,0 +1,26 @@
+$theme: light;
+$space: 15px;
+$space-banner: 65px;
+$space-top: 15px;
+
+$light-theme: (
+  bg: yellow,
+  text: #212529,
+  bg-banner: #29bd7f,
+  text-white: #f8f9fa,
+  bg-link: #202020,
+  bg-gray: rgb(124, 124, 124),
+  bg-lightgray: rgb(211, 211, 211),
+  bg-left-side: rgb(235, 235, 235),
+);
+
+$dark-theme: (
+  bg: rgb(151, 151, 42),
+  text: #212529,
+  bg-banner: #265a36,
+  text-white: #f8f9fa,
+  bg-link: #000000,
+  bg-gray: rgb(90, 90, 90),
+  bg-lightgray: rgb(161, 161, 161),
+   bg-left-side: rgb(177, 177, 177),
+);

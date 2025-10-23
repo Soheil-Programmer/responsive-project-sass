@@ -1,0 +1,28 @@
+header {
+  background-color: theme-color(bg);
+  color: theme-color(text);
+  text-align: center;
+  padding: $space;
+}
+#banner {
+  padding: $space-banner;
+  background-color: theme-color(bg-banner);
+  color: theme-color(text-white);
+  text-align: center;
+}
+
+ul {
+  display: flex;
+  background-color: theme-color(bg-link);
+  padding: $space;
+
+  li {
+    list-style: none;
+
+    a {
+      text-decoration: none;
+      color: theme-color(text-white);
+      padding: 10px;
+    }
+  }
+}
